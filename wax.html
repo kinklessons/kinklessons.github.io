@@ -14,8 +14,8 @@
 <body>
 
 <div id="header-placeholder"></div>
-
-<main>
+<div id="breadcrumb-placeholder"></div>
+<main  data-breadcrumb-category="play" data-breadcrumb-title="Wax Play">
 
 <section class="container section-card">
   <h1>Wax Play: Candle Play, Sensation and Safety</h1>
@@ -561,7 +561,8 @@
       document.getElementById('highlight-placeholder').innerHTML = data;
     });
 </script>
-  <!-- Cloudflare Web Analytics -->
+<script src="/components/breadcrumbs.js" defer></script>
+<!-- Cloudflare Web Analytics -->
   <script defer
     src="https://static.cloudflareinsights.com/beacon.min.js"
     data-cf-beacon='{"token": "9900db7a9ae548f6a1e99f59dda28e1f"}'>

@@ -14,8 +14,8 @@
 <body>
 
 <div id="header-placeholder"></div>
-
-<main>
+<div id="breadcrumb-placeholder"></div>
+<main  data-breadcrumb-category="play" data-breadcrumb-title="Needle Play">
 
 <section class="container section-card">
   <h1>Needle Play: Safety, Consent and Risk Awareness</h1>
@@ -742,7 +742,7 @@
       document.getElementById('highlight-placeholder').innerHTML = data;
     });
 </script>
-
+<script src="/components/breadcrumbs.js" defer></script>
   <!-- Cloudflare Web Analytics -->
   <script defer
     src="https://static.cloudflareinsights.com/beacon.min.js"
