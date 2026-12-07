@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Kink & BDSM Play | Kink Lessons</title>
+    <meta name="description" content="Explore different forms of kink and BDSM play, including bondage, rope, impact, wax, fire, electrical play, pet play, and more. Learn about techniques, considerations, and safety.">
+
+    <link rel="canonical" href="https://kinklessons.com/play.html">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <script>
+        fetch("/components/footer.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("footer-placeholder").innerHTML = html;
+            });
+
+        fetch("/components/header.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("header-placeholder").innerHTML = html;
+            });
+
+        fetch("/components/highlight.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("highlight-placeholder").innerHTML = html;
+            });
+    </script>
+
+    <style>
+        .learn-page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px 70px;
+        }
+
+        .learn-intro {
+            max-width: 800px;
+            margin: 0 auto 45px;
+            text-align: center;
+        }
+
+        .learn-intro h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 18px;
+        }
+
+        .learn-intro p {
+            color: #bbb;
+            font-size: 1.08rem;
+            line-height: 1.8;
+        }
+
+        .learn-divider {
+            width: 70px;
+            height: 3px;
+            background: #c94b55;
+            margin: 25px auto;
+            border: none;
+        }
+
+        .learn-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .learn-card {
+            display: flex;
+            flex-direction: column;
+            padding: 28px;
+            background: #1b1b1b;
+            border: 1px solid #333;
+            border-radius: 12px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s ease,
+                        border-color 0.2s ease,
+                        background 0.2s ease;
+        }
+
+        .learn-card:hover {
+            transform: translateY(-4px);
+            border-color: #c94b55;
+            background: #222;
+        }
+
+        .learn-card-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: rgba(201, 75, 85, 0.12);
+            color: #d65b65;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .learn-card h2 {
+            font-size: 1.35rem;
+            margin: 0 0 12px;
+            color: #fff;
+        }
+
+        .learn-card p {
+            color: #aaa;
+            line-height: 1.7;
+            margin: 0 0 22px;
+            flex-grow: 1;
+        }
+
+        .learn-card-link {
+            color: #d65b65;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .learn-card-link span {
+            display: inline-block;
+            transition: transform 0.2s ease;
+        }
+
+        .learn-card:hover .learn-card-link span {
+            transform: translateX(5px);
+        }
+
+        .learn-note {
+            margin-top: 45px;
+            padding: 25px;
+            border-left: 3px solid #c94b55;
+            background: #1b1b1b;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .learn-note h2 {
+            font-size: 1.2rem;
+            margin: 0 0 10px;
+        }
+
+        .learn-note p {
+            color: #aaa;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        @media (max-width: 650px) {
+            .learn-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .learn-page {
+                padding: 25px 15px 50px;
+            }
+
+            .learn-card {
+                padding: 23px;
+            }
+
+            .learn-intro {
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .learn-card,
+            .learn-card-link span {
+                transition: none;
+            }
+
+            .learn-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div id="breadcrumb-placeholder"></div>
+
+    <main class="learn-page"
+          data-breadcrumb-category="play"
+          data-breadcrumb-title="Play">
+
+        <section class="learn-intro">
+            <h1>Explore Kink & BDSM Play</h1>
+
+            <hr class="learn-divider">
+
+            <p>
+                Kink and BDSM encompass a wide variety of activities,
+                experiences, sensations, and dynamics. From rope and
+                bondage to impact, sensation, and role-based play,
+                there are many different ways to explore.
+            </p>
+
+            <p>
+                These lessons introduce different forms of play,
+                explain common approaches and techniques, and discuss
+                the considerations and risks involved. Whether you're
+                curious about something new or looking to expand your
+                existing knowledge, take your time and explore what
+                interests you.
+            </p>
+        </section>
+
+        <section class="learn-grid" aria-label="Kink and BDSM play topics">
+
+            <a href="bondage.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">⛓️</div>
+                <h2>Bondage</h2>
+                <p>
+                    Explore the world of physical restraint, from
+                    cuffs and restraints to more elaborate forms of
+                    bondage. Learn about different approaches,
+                    equipment, communication, and safety.
+                </p>
+                <div class="learn-card-link">
+                    Explore bondage <span>→</span>
+                </div>
+            </a>
+
+            <a href="breath.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">🌬️</div>
+                <h2>Breath Play</h2>
+                <p>
+                    Understand breath play, its place in BDSM,
+                    and the serious risks associated with restricting
+                    breathing. Learn why this activity carries
+                    potentially life-threatening dangers.
+                </p>
+                <div class="learn-card-link">
+                    Learn about breath play <span>→</span>
+                </div>
+            </a>
+
+            <a href="cnc.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">🎭</div>
+                <h2>Consensual Non-Consent (CNC)</h2>
+                <p>
+                    Explore consensual non-consent dynamics and
+                    roleplay. Understand the importance of extensive
+                    negotiation, clearly established boundaries,
+                    ongoing consent, and safety planning.
+                </p>
+                <div class="learn-card-link">
+                    Explore CNC <span>→</span>
+                </div>
+            </a>
+
+            <a href="electric.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">⚡</div>
+                <h2>Electric Play</h2>
+                <p>
+                    Discover electrical sensation play, including
+                    violet wands, TENS, EMS, and other forms of
+                    e-stim. Understand the equipment, sensations,
+                    and important electrical safety considerations.
+                </p>
+                <div class="learn-card-link">
+                    Explore electric play <span>→</span>
+                </div>
+            </a>
+
+            <a href="fire.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">🔥</div>
+                <h2>Fire Play</h2>
+                <p>
+                    Learn about fire-based sensation play and its
+                    place in kink. Explore the nature of this
+                    practice, associated hazards, and the serious
+                    precautions necessary when working with fire.
+                </p>
+                <div class="learn-card-link">
+                    Explore fire play <span>→</span>
+                </div>
+            </a>
+
+            <a href="impact.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">🪶</div>
+                <h2>Impact Play</h2>
+                <p>
+                    Explore impact play, from light sensation to
+                    heavier forms of striking. Learn about different
+                    instruments, creative approaches, body awareness,
+                    and potential physical risks.
+                </p>
+                <div class="learn-card-link">
+                    Explore impact play <span>→</span>
+                </div>
+            </a>
+
+            <a href="needle.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">📍</div>
+                <h2>Needle Play</h2>
+                <p>
+                    Understand needle play as a form of edge play.
+                    Explore the importance of anatomy, sterile
+                    equipment, infection prevention, bloodborne
+                    pathogen awareness, and medical risks.
+                </p>
+                <div class="learn-card-link">
+                    Learn about needle play <span>→</span>
+                </div>
+            </a>
+
+            <a href="pet.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">🐾</div>
+                <h2>Pet Play</h2>
+                <p>
+                    Discover pet play, including puppy, kitten,
+                    pony, and other animal-inspired roleplay.
+                    Explore the psychological, social, and playful
+                    aspects of these dynamics.
+                </p>
+                <div class="learn-card-link">
+                    Explore pet play <span>→</span>
+                </div>
+            </a>
+
+            <a href="rope.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">🪢</div>
+                <h2>Rope</h2>
+                <p>
+                    Explore rope bondage, including different styles,
+                    ties, and approaches to rope. Learn about rope
+                    selection, communication, circulation, nerve
+                    injuries, and the importance of safety.
+                </p>
+                <div class="learn-card-link">
+                    Explore rope <span>→</span>
+                </div>
+            </a>
+
+            <a href="wax.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">🕯️</div>
+                <h2>Wax Play</h2>
+                <p>
+                    Discover wax play and the range of sensations
+                    it can create. Learn about candle selection,
+                    temperature, skin sensitivity, burn risks,
+                    and safe preparation.
+                </p>
+                <div class="learn-card-link">
+                    Explore wax play <span>→</span>
+                </div>
+            </a>
+
+        </section>
+
+        <section class="learn-note">
+            <h2>Explore With Knowledge and Intention</h2>
+            <p>
+                Every form of play has its own considerations,
+                potential risks, and learning curve. Some activities
+                carry significantly greater risks than others.
+                Understanding those risks, communicating openly,
+                respecting boundaries, and making informed decisions
+                are essential parts of kink exploration. You don't
+                need to try everything, and there is no expectation
+                to move beyond your own comfort level.
+            </p>
+        </section>
+
+    </main>
+
+    <div id="highlight-placeholder"></div>
+    <div id="footer-placeholder"></div>
+
+    <script src="/components/breadcrumbs.js" defer></script>
+
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js'
+        data-cf-beacon='{"token": "9900db7a9ae548f6a1e99f59dda28e1f"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
