@@ -709,3 +709,89 @@ footer {
         margin-right: 5px;
     }
 }
+
+/* ========================================
+   Automatic Previous / Next Article Links
+   ======================================== */
+
+.article-navigation {
+    max-width: 850px;
+    margin: 50px auto 20px;
+    padding-top: 25px;
+    border-top: 1px solid #333;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.article-nav-link {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    padding: 22px;
+
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+
+    color: #fff;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.article-nav-link:hover {
+    background: #222;
+    border-color: #c94b55;
+    transform: translateY(-3px);
+}
+
+.article-nav-link.next {
+    text-align: right;
+    align-items: flex-end;
+}
+
+.article-nav-label {
+    color: #d65b65;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.article-nav-link strong {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.article-nav-spacer {
+    min-width: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .article-navigation {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .article-nav-link.next {
+        text-align: left;
+        align-items: flex-start;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .article-nav-link {
+        transition: none;
+    }
+
+    .article-nav-link:hover {
+        transform: none;
+    }
+}
