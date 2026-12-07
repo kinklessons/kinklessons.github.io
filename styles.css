@@ -608,10 +608,10 @@ button.secondary {
 
 details {
     background: var(--panel);
-#    border: 1px solid var(--border);
+/*    border: 1px solid var(--border);*/
     border-radius: 13px;
-#    margin: 10px 0;
-#    padding: 0 18px
+/*    margin: 10px 0;*/
+/*    padding: 0 18px*/
 }
 
 summary {
@@ -645,5 +645,67 @@ footer {
         width: 160px;
         height: auto;
         margin: 0 auto;
+    }
+}
+
+/* Breadcrumb navigation */
+
+.breadcrumbs {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    font-size: 0.85rem;
+}
+
+.breadcrumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 8px;
+}
+
+.breadcrumbs li {
+    display: inline-flex;
+    align-items: center;
+    color: #999;
+}
+
+.breadcrumbs li + li::before {
+    content: "/";
+    color: #666;
+    margin-right: 8px;
+}
+
+.breadcrumbs a {
+    color: #c94b55;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.breadcrumbs a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.breadcrumbs [aria-current="page"] {
+    color: #ddd;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    .breadcrumbs {
+        padding: 12px 15px;
+        font-size: 0.78rem;
+    }
+
+    .breadcrumbs ol {
+        gap: 5px;
+    }
+
+    .breadcrumbs li + li::before {
+        margin-right: 5px;
     }
 }
