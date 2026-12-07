@@ -27,7 +27,8 @@ fetch("/components/highlight.html")
 </head>
 <body>
   <div id="header-placeholder"></div>
-  <main class="container section-card">
+    <div id="breadcrumb-placeholder"></div>
+  <main class="container section-card" data-breadcrumb-category="learn" data-breadcrumb-title="Negotiations">
      <div class="wrap">
     <h2>The Foundation</h2>
     <p class="muted">Good negotiation is collaborative rather than a contract designed to pressure someone into agreeing. The goal is clarity, not persuasion.</p>
@@ -193,6 +194,6 @@ fetch("/components/highlight.html")
   });
   loadNotes();
 </script>
-
+<script src="/components/breadcrumbs.js" defer></script>
 </body>
 </html>

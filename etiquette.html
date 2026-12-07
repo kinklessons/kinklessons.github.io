@@ -37,8 +37,8 @@ fetch("/components/highlight.html")
 
     <!-- Shared site header -->
     <div id="header-placeholder"></div>
-
-    <main>
+<div id="breadcrumb-placeholder"></div>
+    <main data-breadcrumb-category="learn" data-breadcrumb-title="Dungeon Etiquette">
 
         <section class="container section-card">
             <h1>Dungeon Etiquette: How to Be a Good Guest in a Play Space</h1>
@@ -832,6 +832,7 @@ fetch("/components/highlight.html")
      <div id="footer-placeholder"></div>
 
     <script src="components/js.js"></script>
+    <script src="/components/breadcrumbs.js" defer></script>
   <!-- Cloudflare Web Analytics -->
   <script defer
     src="https://static.cloudflareinsights.com/beacon.min.js"

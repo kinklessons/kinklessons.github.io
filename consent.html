@@ -21,8 +21,8 @@ fetch("/components/header.html")
 </head>
 <body>
    <div id="header-placeholder"></div>
-
-  <main >
+  <div id="breadcrumb-placeholder"></div>
+  <main data-breadcrumb-category="learn" data-breadcrumb-title="Consent">
     <section class="container section-card">
       <h2>Consent FRIES</h2>
       <p>FRIES is a helpful framework for understanding strong consent:</p>
@@ -64,6 +64,7 @@ fetch("/components/header.html")
   <iframe width="560" height="315" src="https://www.youtube.com/embed/pZwvrxVavnQ?si=lXxuYwnYPvvlb51O" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </section>
 <div id="footer-placeholder"></div>
+<script src="/components/breadcrumbs.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9900db7a9ae548f6a1e99f59dda28e1f"}'></script><!-- End Cloudflare Web Analytics --> 
 </body>
 </html>
