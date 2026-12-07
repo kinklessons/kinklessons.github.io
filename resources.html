@@ -21,8 +21,8 @@ fetch("/components/header.html")
 </head>
 <body>
   <div id="header-placeholder"></div>
-
-<section class="container section-card">
+<div id="breadcrumb-placeholder"></div>
+<section class="container section-card" data-breadcrumb-category="resources" data-breadcrumb-title="Resources">
   <h2>Consent &amp; Risk Awareness</h2>
   <p>
     Understanding consent, communication, negotiation, and risk awareness is
@@ -320,6 +320,7 @@ fetch("/components/header.html")
 
 
 <div id="footer-placeholder"></div>
+<script src="/components/breadcrumbs.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9900db7a9ae548f6a1e99f59dda28e1f"}'></script><!-- End Cloudflare Web Analytics --> 
 </body>
 </html>
