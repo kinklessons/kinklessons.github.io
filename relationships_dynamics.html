@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Relationships & Dynamics | Kink Lessons</title>
+    <meta name="description" content="Explore relationships and relationship dynamics, including Dominance and submission, power exchange, monogamy, polyamory, and swinging.">
+
+    <link rel="canonical" href="https://kinklessons.com/dynamics.html">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <script>
+        fetch("/components/footer.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("footer-placeholder").innerHTML = html;
+            });
+
+        fetch("/components/header.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("header-placeholder").innerHTML = html;
+            });
+
+        fetch("/components/highlight.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("highlight-placeholder").innerHTML = html;
+            });
+    </script>
+
+    <style>
+        .learn-page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px 70px;
+        }
+
+        .learn-intro {
+            max-width: 800px;
+            margin: 0 auto 45px;
+            text-align: center;
+        }
+
+        .learn-intro h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 18px;
+        }
+
+        .learn-intro p {
+            color: #bbb;
+            font-size: 1.08rem;
+            line-height: 1.8;
+        }
+
+        .learn-divider {
+            width: 70px;
+            height: 3px;
+            background: #c94b55;
+            margin: 25px auto;
+            border: none;
+        }
+
+        .learn-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .learn-card {
+            display: flex;
+            flex-direction: column;
+            padding: 28px;
+            background: #1b1b1b;
+            border: 1px solid #333;
+            border-radius: 12px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s ease,
+                        border-color 0.2s ease,
+                        background 0.2s ease;
+        }
+
+        .learn-card:hover {
+            transform: translateY(-4px);
+            border-color: #c94b55;
+            background: #222;
+        }
+
+        .learn-card-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: rgba(201, 75, 85, 0.12);
+            color: #d65b65;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .learn-card h2 {
+            font-size: 1.35rem;
+            margin: 0 0 12px;
+            color: #fff;
+        }
+
+        .learn-card p {
+            color: #aaa;
+            line-height: 1.7;
+            margin: 0 0 22px;
+            flex-grow: 1;
+        }
+
+        .learn-card-link {
+            color: #d65b65;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .learn-card-link span {
+            display: inline-block;
+            transition: transform 0.2s ease;
+        }
+
+        .learn-card:hover .learn-card-link span {
+            transform: translateX(5px);
+        }
+
+        .learn-note {
+            margin-top: 45px;
+            padding: 25px;
+            border-left: 3px solid #c94b55;
+            background: #1b1b1b;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .learn-note h2 {
+            font-size: 1.2rem;
+            margin: 0 0 10px;
+        }
+
+        .learn-note p {
+            color: #aaa;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        @media (max-width: 650px) {
+            .learn-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .learn-page {
+                padding: 25px 15px 50px;
+            }
+
+            .learn-card {
+                padding: 23px;
+            }
+
+            .learn-intro {
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .learn-card,
+            .learn-card-link span {
+                transition: none;
+            }
+
+            .learn-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div id="breadcrumb-placeholder"></div>
+
+    <main class="learn-page"
+          data-breadcrumb-category="dynamics"
+          data-breadcrumb-title="Relationships & Dynamics">
+
+        <section class="learn-intro">
+            <h1>Relationships & Dynamics</h1>
+
+            <hr class="learn-divider">
+
+            <p>
+                Relationships and personal connections come in many
+                different forms. Kink can be part of those connections,
+                influencing how people relate to one another, share
+                authority, express intimacy, and build trust.
+            </p>
+
+            <p>
+                From Dominance and submission to consensual power
+                exchange and different relationship structures,
+                there is no single model that works for everyone.
+                Explore these topics to better understand the
+                different ways people build connections, establish
+                expectations, and create relationships that work
+                for them.
+            </p>
+        </section>
+
+        <section class="learn-grid" aria-label="Relationships and dynamics topics">
+
+            <a href="ds.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">👑</div>
+                <h2>D/s Dynamics</h2>
+                <p>
+                    Explore Dominance and submission and the different
+                    ways people build D/s relationships. Learn about
+                    dominant and submissive roles, expectations,
+                    communication, responsibilities, and the many
+                    ways these dynamics can take shape.
+                </p>
+                <div class="learn-card-link">
+                    Explore D/s dynamics <span>→</span>
+                </div>
+            </a>
+
+            <a href="power-exchange.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">⚖️</div>
+                <h2>Power Exchange</h2>
+                <p>
+                    Understand the consensual exchange of authority,
+                    control, and responsibility between partners.
+                    Explore different approaches to power exchange,
+                    from individual scenes to ongoing dynamics,
+                    and the trust and communication that support them.
+                </p>
+                <div class="learn-card-link">
+                    Learn about power exchange <span>→</span>
+                </div>
+            </a>
+
+            <a href="relationships.html" class="learn-card">
+                <div class="learn-card-icon" aria-hidden="true">❤️</div>
+                <h2>Relationships</h2>
+                <p>
+                    Explore different relationship structures and
+                    approaches to connection, including monogamy,
+                    monogamish relationships, polyamory, and swinging.
+                    Understand how people navigate commitment,
+                    intimacy, boundaries, communication, and
+                    relationships with multiple partners.
+                </p>
+                <div class="learn-card-link">
+                    Explore relationships <span>→</span>
+                </div>
+            </a>
+
+        </section>
+
+        <section class="learn-note">
+            <h2>There Is No One-Size-Fits-All Relationship</h2>
+            <p>
+                Every relationship is different. Some people prefer
+                traditional relationship structures, others build
+                relationships around power exchange, and some combine
+                multiple partners, dynamics, or forms of connection.
+                What matters is that everyone involved understands
+                the relationship, communicates openly, and has the
+                freedom to establish and maintain their own boundaries.
+                Healthy relationships are built through mutual respect,
+                honesty, trust, and ongoing consent.
+            </p>
+        </section>
+
+    </main>
+
+    <div id="highlight-placeholder"></div>
+    <div id="footer-placeholder"></div>
+
+    <script src="/components/breadcrumbs.js" defer></script>
+
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js'
+        data-cf-beacon='{"token": "9900db7a9ae548f6a1e99f59dda28e1f"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>

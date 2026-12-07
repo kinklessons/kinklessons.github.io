@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         relationships: {
             label: "Relationships & Dynamics",
-            href: "/all-relationships.html"
+            href: "/relationships_dynamics.html"
         },
         resources: {
             label: "Tools and Resources",
