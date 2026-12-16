@@ -795,3 +795,37 @@ footer {
         transform: none;
     }
 }
+
+.footer-social {
+  margin: 1.25rem 0;
+}
+
+.footer-social h3 {
+  color: #e63946;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0.5rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-social img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.footer-social a:hover {
+  transform: translateY(-3px);
+  opacity: 0.75;
+}
+
+.footer-links {
+  margin-top: 1.25rem;
+}
